@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aigate"
+version = "0.1.0"
+description = "Commit gate for AI-written code"
+requires-python = ">=3.10"
+dependencies = ["rich>=13", "ruff>=0.5", "pre-commit>=3"]
+
+[project.scripts]
+aigate = "aigate.cli:main"
+
+[tool.setuptools]
+packages = ["aigate"]
